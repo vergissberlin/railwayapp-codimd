@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/vergissberlin/railwayapp-codimd/compare/v0.2.0...v0.2.1) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update postgres docker tag to v18.7 ([#13](https://github.com/vergissberlin/railwayapp-codimd/issues/13)) ([bd0485f](https://github.com/vergissberlin/railwayapp-codimd/commit/bd0485febdafaae0d1eb287181517f8ede1789cd))
+
 ## [0.2.0](https://github.com/vergissberlin/railwayapp-codimd/compare/v0.1.0...v0.2.0) (2026-10-28)
 
 
